@@ -1,0 +1,17 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}\usepackage{lmodern}\usepackage[margin=2.2cm]{geometry}\usepackage{enumitem}
+\newcommand{\code}[1]{\texttt{#1}}
+\title{AurPackages --- ESSENCE}\date{2026-12-26}
+\begin{document}\maketitle
+\section*{What is essential}
+Nothing. This project holds only AUR package recipes (\code{PKGBUILD} and \code{.SRCINFO}) of the author. By the Minervarr philosophy packaging is per platform and never essential code, so there is no code here that another application could embed. This repository keeps only the \code{LICENSE} and this file, so that the three-sibling layout stays complete.
+\section*{Where the content went (nothing deleted)}
+\begin{itemize}[nosep]
+\item \code{badged-bin/} and \code{shader-slang-git-nerio-original/} (PKGBUILD, .SRCINFO, .gitignore) moved to \code{test\_AurPackages/recipes/}; the previous versions stay in the git history of this repository.
+\item Description and recipe notes: \code{doc\_AurPackages}.
+\end{itemize}
+\section*{Decision and proposal for the author}
+Decision taken by default (safest, undoable): recipes moved to \code{test\_}. Proposal: since the project has no essential code, the author may later retire \code{src\_AurPackages} (kept only because deleting is forbidden) or keep it as the licence holder; undo by moving the folders back. No platform repo: no public application exists.
+\section*{Embedding}
+Not applicable. To publish a recipe to the AUR, copy a folder of \code{test\_AurPackages/recipes/} into an AUR git checkout.
+\end{document}
